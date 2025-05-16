@@ -4,10 +4,10 @@
   "description": "Crud Operation mini project",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "Faisal Chowdhury",
+  "author": "Faisal-Chowdhury",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
